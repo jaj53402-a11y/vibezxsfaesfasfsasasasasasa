@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Timeline Be Wild</title>
+<title>Trending Video</title>
 
 <style>
 *{
@@ -18,107 +18,67 @@ body{
   display:flex;
   justify-content:center;
   align-items:center;
-  overflow:hidden;
+  padding:20px;
 
-  /* BACKGROUND ASLI LU */
-  background:url('https://cdn.aceimg.com/5fb7ae234.jpg') no-repeat center center/cover;
+  /* BACKGROUND */
+  background:url('https://cdn.aceimg.com/5fb7ae234.jpg') center/cover no-repeat;
 }
 
-/* cinematic overlay (bukan nutup total) */
-body::before{
-  content:"";
-  position:absolute;
-  width:100%;
-  height:100%;
-  background:
-    radial-gradient(circle at center, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.85) 100%);
+/* overlay simple biar teks kebaca */
+.overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.55);
 }
 
 /* container */
 .container{
   position:relative;
   z-index:2;
-  max-width:420px;
   width:100%;
-  padding:30px 24px;
-  border-radius:22px;
-
-  /* glass effect */
-  background:rgba(15,15,15,0.55);
-  backdrop-filter:blur(10px);
-
-  box-shadow:0 20px 60px rgba(0,0,0,0.7);
+  max-width:380px;
   text-align:center;
-}
-
-/* badge */
-.badge{
-  display:inline-block;
-  font-size:11px;
-  background:#ff2d55;
   color:#fff;
-  padding:5px 14px;
-  border-radius:999px;
-  margin-bottom:14px;
-  font-weight:600;
 }
 
 /* headline */
 h1{
   font-size:22px;
-  color:#fff;
-  font-weight:700;
+  font-weight:600;
   line-height:1.4;
   margin-bottom:28px;
 }
 
 /* tombol utama */
-.btn-main{
+.btn{
   display:block;
   width:100%;
   padding:18px;
-  border-radius:18px;
-  font-size:18px;
-  font-weight:800;
-  text-decoration:none;
+  border-radius:12px;
+  background:#e50914;
   color:#fff;
-
-  background:linear-gradient(135deg,#ff2d55,#ff0000);
-  box-shadow:0 12px 30px rgba(255,0,0,0.45);
-
-  transition:.25s;
-  margin-bottom:14px;
+  font-size:17px;
+  font-weight:700;
+  text-decoration:none;
+  margin-bottom:12px;
+  transition:0.2s;
 }
 
-.btn-main:hover{
-  transform:translateY(-2px) scale(1.03);
+.btn:hover{
+  opacity:0.9;
 }
 
 /* tombol kedua */
-.btn-alt{
-  display:block;
-  width:100%;
-  padding:16px;
-  border-radius:16px;
-  font-size:15px;
-  font-weight:600;
-  text-decoration:none;
-
-  background:rgba(255,255,255,0.08);
-  color:#ddd;
-
-  transition:.25s;
-}
-
-.btn-alt:hover{
-  background:rgba(255,255,255,0.18);
+.btn.secondary{
+  background:rgba(255,255,255,0.15);
+  font-weight:500;
 }
 
 /* note */
 .note{
   font-size:12px;
-  color:#aaa;
-  margin-top:14px;
+  color:#ddd;
+  margin-top:10px;
 }
 
 </style>
@@ -126,16 +86,16 @@ h1{
 
 <body>
 
+<div class="overlay"></div>
+
 <div class="container">
 
-<div class="badge">TRENDING NOW</div>
-
 <h1>
-People weren’t expecting THIS moment… 😳
+Watch what happened here… 😳
 </h1>
 
 <a href="https://possessedannihilation.com/hk2xn0s6pa?key=cf8cdc31989bb9f2c2179e5ee12b7fa5"
-class="btn-main"
+class="btn"
 target="_blank"
 rel="noopener noreferrer"
 onclick="setTimeout(() => { window.open(this.href, '_blank'); }, 200); return false;">
@@ -143,14 +103,14 @@ onclick="setTimeout(() => { window.open(this.href, '_blank'); }, 200); return fa
 </a>
 
 <a href="https://timelinebewild.github.io/Viralz/?v=7e78cd341.mp4"
-class="btn-alt"
+class="btn secondary"
 target="_blank"
 rel="noopener noreferrer">
 Try alternate link
 </a>
 
 <div class="note">
-If video doesn’t load, use backup link above.
+If the video doesn't load, use the backup link.
 </div>
 
 </div>
