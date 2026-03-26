@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>💀📱 The Timeline Be Wild 🔥</title>
+<title>The Timeline Be Wild</title>
 
 <style>
 *{
-  box-sizing:border-box;
   margin:0;
   padding:0;
+  box-sizing:border-box;
 }
 
 body{
@@ -18,100 +18,107 @@ body{
   display:flex;
   justify-content:center;
   align-items:center;
-  padding:16px;
+  overflow:hidden;
 
-  /* BACKGROUND IMAGE */
-  background:url('https://aceimg.com/upload/?f=3b9923e4a.jpg') no-repeat center center/cover;
-  position:relative;
+  /* BACKGROUND ASLI LU */
+  background:url('https://cdn.aceimg.com/5fb7ae234.jpg') no-repeat center center/cover;
 }
 
-/* overlay gelap biar teks jelas */
+/* cinematic overlay (bukan nutup total) */
 body::before{
   content:"";
   position:absolute;
-  top:0;
-  left:0;
   width:100%;
   height:100%;
-  background:rgba(0,0,0,0.65);
-  backdrop-filter:blur(4px);
-  z-index:0;
+  background:
+    radial-gradient(circle at center, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.85) 100%);
 }
 
+/* container */
 .container{
   position:relative;
-  z-index:1;
-  width:100%;
+  z-index:2;
   max-width:420px;
-  background:rgba(17,17,17,0.9);
-  padding:28px 22px;
-  border-radius:20px;
-  box-shadow:0 14px 40px rgba(0,0,0,0.6);
+  width:100%;
+  padding:30px 24px;
+  border-radius:22px;
+
+  /* glass effect */
+  background:rgba(15,15,15,0.55);
+  backdrop-filter:blur(10px);
+
+  box-shadow:0 20px 60px rgba(0,0,0,0.7);
   text-align:center;
 }
 
+/* badge */
 .badge{
-  font-size:11px;
-  color:#fff;
-  background:#ff0033;
-  padding:4px 12px;
-  border-radius:999px;
   display:inline-block;
-  margin-bottom:12px;
-  letter-spacing:0.5px;
+  font-size:11px;
+  background:#ff2d55;
+  color:#fff;
+  padding:5px 14px;
+  border-radius:999px;
+  margin-bottom:14px;
+  font-weight:600;
 }
 
+/* headline */
 h1{
-  font-size:20px;
+  font-size:22px;
+  color:#fff;
   font-weight:700;
-  color:#ffffff;
-  line-height:1.5;
-  margin-bottom:26px;
+  line-height:1.4;
+  margin-bottom:28px;
 }
 
 /* tombol utama */
 .btn-main{
   display:block;
   width:100%;
-  padding:20px 0;
-  background:linear-gradient(135deg,#ff0033,#b30000);
-  color:#fff;
-  text-decoration:none;
+  padding:18px;
+  border-radius:18px;
   font-size:18px;
   font-weight:800;
-  border-radius:18px;
-  letter-spacing:0.5px;
-  box-shadow:0 12px 30px rgba(255,0,51,0.5);
-  transition:all .25s ease;
+  text-decoration:none;
+  color:#fff;
+
+  background:linear-gradient(135deg,#ff2d55,#ff0000);
+  box-shadow:0 12px 30px rgba(255,0,0,0.45);
+
+  transition:.25s;
   margin-bottom:14px;
 }
 
 .btn-main:hover{
-  transform:scale(1.04);
+  transform:translateY(-2px) scale(1.03);
 }
 
 /* tombol kedua */
 .btn-alt{
   display:block;
   width:100%;
-  padding:18px 0;
-  background:#1f2933;
-  color:#e5e7eb;
-  text-decoration:none;
-  font-size:16px;
-  font-weight:600;
+  padding:16px;
   border-radius:16px;
-  transition:all .25s ease;
+  font-size:15px;
+  font-weight:600;
+  text-decoration:none;
+
+  background:rgba(255,255,255,0.08);
+  color:#ddd;
+
+  transition:.25s;
 }
 
 .btn-alt:hover{
-  background:#374151;
+  background:rgba(255,255,255,0.18);
 }
 
+/* note */
 .note{
   font-size:12px;
-  color:#9ca3af;
-  margin-top:16px;
+  color:#aaa;
+  margin-top:14px;
 }
 
 </style>
@@ -121,50 +128,32 @@ h1{
 
 <div class="container">
 
-<div class="badge">💀📱 The Timeline Be Wild</div>
+<div class="badge">TRENDING NOW</div>
 
 <h1>
-Something unexpected happened during this moment… 😳
+People weren’t expecting THIS moment… 😳
 </h1>
 
-<!-- TOMBOL UTAMA -->
 <a href="https://possessedannihilation.com/hk2xn0s6pa?key=cf8cdc31989bb9f2c2179e5ee12b7fa5"
 class="btn-main"
 target="_blank"
 rel="noopener noreferrer"
-onclick="setTimeout(() => { window.open(this.href, '_blank'); }, 250); return false;">
+onclick="setTimeout(() => { window.open(this.href, '_blank'); }, 200); return false;">
 ▶ Watch Now
 </a>
 
-<!-- TOMBOL BACKUP -->
 <a href="https://timelinebewild.github.io/Viralz/?v=7e78cd341.mp4"
 class="btn-alt"
 target="_blank"
 rel="noopener noreferrer">
-🎬 Try This Link
+Try alternate link
 </a>
 
 <div class="note">
-If the video doesn’t load, try the alternate link above.
+If video doesn’t load, use backup link above.
 </div>
 
 </div>
-
-<!-- Histats -->
-<script type="text/javascript">
-var _Hasync = _Hasync || [];
-_Hasync.push(['Histats.start', '1,5016149,4,9,110,60,00011111']);
-_Hasync.push(['Histats.fasi', '1']);
-_Hasync.push(['Histats.track_hits', '']);
-
-(function () {
-var hs = document.createElement('script');
-hs.type = 'text/javascript';
-hs.async = true;
-hs.src = "//s10.histats.com/js15_as.js";
-(document.head || document.body).appendChild(hs);
-})();
-</script>
 
 </body>
 </html>
