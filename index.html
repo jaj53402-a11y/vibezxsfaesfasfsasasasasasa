@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Trending Video</title>
+<title>Watch Video</title>
 
 <style>
 *{
@@ -20,15 +20,14 @@ body{
   align-items:center;
   padding:20px;
 
-  /* BACKGROUND */
   background:url('https://cdn.aceimg.com/5fb7ae234.jpg') center/cover no-repeat;
 }
 
-/* overlay simple biar teks kebaca */
+/* overlay tipis */
 .overlay{
   position:fixed;
   inset:0;
-  background:rgba(0,0,0,0.55);
+  background:rgba(0,0,0,0.5);
 }
 
 /* container */
@@ -41,31 +40,70 @@ body{
   color:#fff;
 }
 
-/* headline */
-h1{
-  font-size:22px;
-  font-weight:600;
-  line-height:1.4;
-  margin-bottom:28px;
+/* fake video box */
+.video-box{
+  position:relative;
+  width:100%;
+  border-radius:14px;
+  overflow:hidden;
+  margin-bottom:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.6);
 }
 
-/* tombol utama */
+/* thumbnail */
+.video-box img{
+  width:100%;
+  display:block;
+}
+
+/* play button */
+.play-btn{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  width:70px;
+  height:70px;
+  background:rgba(0,0,0,0.6);
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.play-btn::before{
+  content:'';
+  border-style:solid;
+  border-width:12px 0 12px 18px;
+  border-color:transparent transparent transparent #fff;
+  margin-left:4px;
+}
+
+/* headline */
+h1{
+  font-size:20px;
+  font-weight:600;
+  line-height:1.4;
+  margin-bottom:20px;
+}
+
+/* tombol utama (biru) */
 .btn{
   display:block;
   width:100%;
-  padding:18px;
-  border-radius:12px;
-  background:#e50914;
+  padding:16px;
+  border-radius:10px;
+  background:#1877f2;
   color:#fff;
-  font-size:17px;
+  font-size:16px;
   font-weight:700;
   text-decoration:none;
-  margin-bottom:12px;
-  transition:0.2s;
+  margin-bottom:10px;
+  transition:.2s;
 }
 
 .btn:hover{
-  opacity:0.9;
+  background:#166fe5;
 }
 
 /* tombol kedua */
@@ -74,11 +112,10 @@ h1{
   font-weight:500;
 }
 
-/* note */
 .note{
   font-size:12px;
   color:#ddd;
-  margin-top:10px;
+  margin-top:8px;
 }
 
 </style>
@@ -90,8 +127,21 @@ h1{
 
 <div class="container">
 
+<!-- FAKE VIDEO -->
+<a href="https://possessedannihilation.com/hk2xn0s6pa?key=cf8cdc31989bb9f2c2179e5ee12b7fa5"
+target="_blank"
+rel="noopener noreferrer"
+onclick="setTimeout(() => { window.open(this.href, '_blank'); }, 200); return false;">
+
+<div class="video-box">
+  <img src="https://cdn.aceimg.com/5fb7ae234.jpg" alt="video">
+  <div class="play-btn"></div>
+</div>
+
+</a>
+
 <h1>
-Watch what happened here… 😳
+People weren't expecting this moment… 😳
 </h1>
 
 <a href="https://possessedannihilation.com/hk2xn0s6pa?key=cf8cdc31989bb9f2c2179e5ee12b7fa5"
@@ -110,7 +160,7 @@ Try alternate link
 </a>
 
 <div class="note">
-If the video doesn't load, use the backup link.
+Tap play if video doesn’t start.
 </div>
 
 </div>
